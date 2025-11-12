@@ -1,0 +1,50 @@
+{
+  "name": "books",
+  "version": "0.0.0",
+  "type": "module",
+  "engines": {
+    "node": "22.18.0"
+  },
+  "packageManager": "pnpm@10.20.0",
+  "scripts": {
+    "ng": "ng",
+    "start:books": "ng serve --project books",
+    "build:books": "NG_BUILD_OPTIMIZE_CHUNKS=1 ng build --project books",
+    "test:books": "ng test --watch=false --project books"
+  },
+  "private": true,
+  "dependencies": {
+    "@angular/common": "21.0.0-rc.2",
+    "@angular/compiler": "21.0.0-rc.2",
+    "@angular/core": "21.0.0-rc.2",
+    "@angular/forms": "21.0.0-rc.2",
+    "@angular/platform-browser": "21.0.0-rc.2",
+    "@angular/platform-server": "21.0.0-rc.2",
+    "@angular/router": "21.0.0-rc.2",
+    "@angular/ssr": "21.0.0-rc.2",
+    "@ng-bootstrap/ng-bootstrap": "19.0.1",
+    "express": "^5.1.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1"
+  },
+  "devDependencies": {
+    "@angular-eslint/builder": "20.5.1",
+    "@angular/build": "21.0.0-rc.2",
+    "@angular/cli": "21.0.0-rc.2",
+    "@angular/compiler-cli": "21.0.0-rc.2",
+    "@angular/localize": "21.0.0-rc.2",
+    "@playwright/test": "1.56.1",
+    "@types/express": "5.0.5",
+    "@types/node": "22.19.1",
+    "@vitest/browser-playwright": "4.0.8",
+    "@vitest/expect": "4.0.8",
+    "@vitest/spy": "4.0.8",
+    "ng-packagr": "21.0.0-rc.0",
+    "playwright": "1.56.1",
+    "playwright-ng-schematics": "2.1.1",
+    "prettier": "3.6.2",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.46.3",
+    "vitest": "4.0.8"
+  }
+}

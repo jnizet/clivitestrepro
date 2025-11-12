@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Ninja Squad</title>
+    <base href="/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/png" href="/favicon.svg" />
+  </head>
+  <body>
+    <b-root></b-root>
+    <script>
+      function recaptchaCallback() {
+        window.recaptchaReady = true;
+      }
+    </script>
+    <script src="https://www.google.com/recaptcha/api.js?onload=recaptchaCallback&render=explicit" async defer></script>
+  </body>
+</html>

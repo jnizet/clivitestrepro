@@ -1,0 +1,11 @@
+// use flex and min-height on the content and flex:1 on main to make sure the footer is always at the bottom of the page
+// even when the main section is very short
+.content {
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  position: relative;
+}
